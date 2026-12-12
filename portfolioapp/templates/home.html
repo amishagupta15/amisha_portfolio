@@ -1,0 +1,321 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Amisha Gupta</title>
+    <link rel="icon" type="image/x-icon" href="./images/favicon.jp">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="flex s-around bg-color">
+        <div class="left-nav">
+            <h2 class="t-white">Portfolio</h2>
+        </div>
+        <div class="right-nav">
+            <ul class="flex">
+                <li><a href="#home" class="t-white roboto">Home <i class="fa-solid fa-house"></i></a></li>
+                <li><a href="#about" class="t-white roboto">About <i class="fa-solid fa-user"></i></a></li>
+                <li><a href="#skills" class="t-white roboto">Skills <i class="fa-solid fa-cogs"></i></a></li>
+                <li><a href="#projects" class="t-white roboto">Projects <i class="fa-solid fa-briefcase"></i></a></li>
+                <li><a href="#contact" class="t-white roboto">Contact <i class="fa-solid fa-envelope"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="flex s-around sw-80 m-auto">
+        <div class="home-left flex items-center">
+            <div class="home-content">
+                <h6 class="home-hi poppinss">Hi, I am</h6>
+                <h1 class="t-white">Amisha Gupta</h1>
+                <h4 class="poppinss">Software Engineer</h4>
+                <div class="home-buttons">
+                    <a href="{% static 'pdf/Amisha_Gupta_Resume.pdf' %}" target="_blank">
+                        <button class="btn poppins">Resume <i class="fa-solid fa-download"></i></button>
+                    </a>
+                    <a class="btn live poppins" id="hireme" href="#contact">Let's Talk <i class="fa-solid fa-comment"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-right flex s-center items-center">
+            <div class="circle flex s-center items-center" id="mainImage">
+                <img src="{% static 'images/amisha.png' %}" alt="Amisha Gupta - Software Engineer">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header">
+            <h1>About Me</h1>
+        </div>
+        <div class="about-container flex">
+            <div class="about-image">
+                <img src="{% static 'images/amisha.png' %}" alt="Amisha Gupta">
+            </div>
+            <div class="about-content">
+                <h2>I'm Amisha Gupta</h2>
+                <h4>Software Engineer</h4>
+                <p>
+                    Passionate Software Engineer with a strong foundation in full-stack development, 
+                    problem-solving, and building scalable applications. Experienced in working with 
+                    modern web technologies, databases, and cloud platforms. I enjoy creating 
+                    innovative solutions that make an impact and continuously learning new skills 
+                    to stay ahead in the tech world.
+                </p>
+                <div class="about-buttons">
+                    <a href="{% static 'pdf/Amisha_Gupta_Resume.pdf' %}" target="_blank">
+                        <button class="btn poppins">Resume <i class="fa-solid fa-file-pdf"></i></button>
+                    </a>
+                    <a class="btn live poppins" href="#contact">Hire Me <i class="fa-solid fa-handshake"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-header">
+            <h1>Skills</h1>
+        </div>
+        <div class="services-container flex">
+            <div class="skills-image">
+                <img src="{% static 'images/pro.webp' %}" alt="Programming Skills">
+            </div>
+            <div class="skillss-container">
+                <div class="django bar">
+                    <div class="skill-info">
+                        <span>Django</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress django-progress"></div>
+                    </div>
+                </div>
+                <div class="python bar">
+                    <div class="skill-info">
+                        <span>Python</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress python-progress"></div>
+                    </div>
+                </div>
+                <div class="javascript bar">
+                    <div class="skill-info">
+                        <span>JavaScript</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress javascript-progress"></div>
+                    </div>
+                </div>
+                <div class="c bar">
+                    <div class="skill-info">
+                        <span>C</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress c-progress"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="section-header">
+            <h1>Projects</h1>
+        </div>
+        <div class="projects-container flex">
+            <div class="project">
+                <div class="project-icon">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <h2>Multi-Language Translator</h2>
+                <p>Engineered a real-time NLP translator supporting English, Hindi, Odia, and 5+ Indian languages for educational content translation.</p>
+                <p>Built an interactive Streamlit UI powered by Hugging Face Transformers and Google Translate API to break language barriers.</p>
+                <div class="tech-stack">
+                    <span class="tech">Python</span>
+                    <span class="tech">NLP</span>
+                    <span class="tech">Hugging Face</span>
+                    <span class="tech">Streamlit</span>
+                </div>
+                <div class="buttons">
+                    <a href="https://github.com/amishagupta15" target="_blank" class="btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="#" class="btn live">
+                        <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-icon">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                </div>
+                <h2>Asset Management System (SAIL)</h2>
+                <p>Engineered a full-stack web application for SAIL / Bokaro Steel Plant to manage 500+ organizational assets, reducing manual tracking effort by 40%.</p>
+                <p>Built an Excel-to-SQLite Pandas import pipeline, role-based Admin/Manager auth, Chart.js analytics dashboards, and PDF/Excel exports.</p>
+                <div class="tech-stack">
+                    <span class="tech">Django</span>
+                    <span class="tech">SQLite</span>
+                    <span class="tech">Pandas</span>
+                    <span class="tech">Chart.js</span>
+                    <span class="tech">Bootstrap</span>
+                </div>
+                <div class="buttons">
+                    <a href="https://github.com/amishagupta15" target="_blank" class="btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="#" class="btn live">
+                        <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-icon">
+                    <i class="fa-solid fa-cloud-sun"></i>
+                </div>
+                <h2>Weather Forecast Application</h2>
+                <p>Built a Python weather forecasting application integrating the OpenWeather REST API for real-time weather data.</p>
+                <p>Supports location-based search to display live temperature, conditions, and forecast details cleanly.</p>
+                <div class="tech-stack">
+                    <span class="tech">Python</span>
+                    <span class="tech">Requests</span>
+                    <span class="tech">OpenWeather API</span>
+                </div>
+                <div class="buttons">
+                    <a href="https://github.com/amishagupta15" target="_blank" class="btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="#" class="btn live">
+                        <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h2>Portfolio Website</h2>
+                <p>Designed and deployed a responsive personal portfolio website to showcase projects, technical skills, and resume.</p>
+                <p>Features smooth animations, responsive layout, and a Django backend with contact form database support.</p>
+                <div class="tech-stack">
+                    <span class="tech">HTML5</span>
+                    <span class="tech">CSS3</span>
+                    <span class="tech">JavaScript</span>
+                    <span class="tech">Django</span>
+                </div>
+                <div class="buttons">
+                    <a href="https://github.com/amishagupta15" target="_blank" class="btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="#home" class="btn live">
+                        <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header">
+            <h1>Contact Me</h1>
+            <p class="section-subtitle">Let's work together to bring your ideas to life</p>
+        </div>
+        <div class="contact-container flex">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p>amigupra122002@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p>+91 9234754394</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Location</h4>
+                        <p>Bhubaneswar, Odisha, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <form method="post" action="{% url 'contact' %}" class="contact-form">
+                {% csrf_token %}
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Enter Your Name" required>
+                    <i class="fa-solid fa-user form-icon"></i>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Enter Your Email" required>
+                    <i class="fa-solid fa-envelope form-icon"></i>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="number" placeholder="Enter Your Phone" required>
+                    <i class="fa-solid fa-phone form-icon"></i>
+                </div>
+                <div class="form-group">
+                    <textarea name="content" placeholder="Enter Your Message" required></textarea>
+                    <i class="fa-solid fa-comment form-icon"></i>
+                </div>
+                <button type="submit" class="btn submit-btn">
+                    <i class="fa-solid fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <ul class="socials">
+                    <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 All Rights Reserved - <span>Amisha Gupta</span></p>
+        </div>
+    </footer>
+</body>
+</html>
